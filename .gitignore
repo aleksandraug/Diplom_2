@@ -17,3 +17,4 @@ out/
 # Allure generated files
 allure-results/
 allure-report/
+.allure/
