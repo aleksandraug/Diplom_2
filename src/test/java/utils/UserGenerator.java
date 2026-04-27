@@ -1,6 +1,6 @@
 package utils;
 
-import stellarburgers.model.User;
+import model.User;
 
 import java.util.UUID;
 

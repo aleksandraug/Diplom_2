@@ -2,9 +2,9 @@ package client;
 
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
-import stellarburgers.model.User;
-import stellarburgers.model.UserCredentials;
-import stellarburgers.model.UserUpdateRequest;
+import model.User;
+import model.UserCredentials;
+import model.UserUpdateRequest;
 
 public class UserClient extends ApiClient {
 

@@ -2,7 +2,7 @@ package client;
 
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
-import stellarburgers.model.OrderRequest;
+import model.OrderRequest;
 
 public class OrderClient extends ApiClient {
 
